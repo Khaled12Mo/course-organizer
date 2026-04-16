@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CourseOrganizer</title>
+    <!-- Google Fonts: Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">
+          <svg
+            class="logo-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="32"
+            height="32"
+            fill="#000000"
+            viewBox="0 0 256 256"
+            data--h-bstatus="0OBSERVED"
+          >
+            <path
+              d="M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64ZM160,88h40a8,8,0,0,1,0,16H160a8,8,0,0,1,0-16Zm48,40a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,128Zm0,32a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,160Z"
+              data--h-bstatus="0OBSERVED"
+            ></path>
+          </svg>
+
+          CourseOrganizer
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="courses.html">My Courses</a></li>
+          <li><a href="add-course.html" class="active">Add Course</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main class="container page-section">
+        
+        <div class="form-header">
+            <h1>Add a New Course</h1>
+        </div>
+
+        <!-- Form Card -->
+        <div class="form-card">
+            <form>
+                
+                <div class="form-grid">
+                    <!-- Course Title -->
+                    <div class="form-group full-width">
+                        <label for="courseTitle">Course Title</label>
+                        <input type="text" id="courseTitle" class="form-control input-large" placeholder="CSS course" required>
+                    </div>
+
+
+                    <!-- Course URL -->
+                    <div class="form-group">
+                        <label for="instructor">Instructor</label>
+                        <select id="instructor" class="form-control">
+                            <option value="mr.khaled">Mr.Khaled</option>
+                            <option value="mr.fathi">Mr.Fathi</option>
+                            <option value="ms.dalia">Ms.Dalia</option>
+                            <option value="mr.amr">Mr.Amr</option>
+                        </select>
+                    </div>
+
+                    <!-- Credit Hours -->
+                    <div class="form-group">
+                        <label for="duration">Credit Hours</label>
+                        <input type="number" id="duration" class="form-control" placeholder="e.g. 45" min="1">
+                    </div>
+
+                    <!-- Notes -->
+                    <div class="form-group full-width">
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" class="form-control" rows="4" placeholder="Why are you taking this course? What do you hope to achieve?"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    <button type="submit" class="btn btn-primary">Save Course</button>
+                </div>
+
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 CourseOrganizer. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CourseOrganizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- Navigation-->
+  <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">
+          <svg
+            class="logo-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="32"
+            height="32"
+            fill="#000000"
+            viewBox="0 0 256 256"
+            data--h-bstatus="0OBSERVED"
+          >
+            <path
+              d="M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64ZM160,88h40a8,8,0,0,1,0,16H160a8,8,0,0,1,0-16Zm48,40a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,128Zm0,32a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,160Z"
+              data--h-bstatus="0OBSERVED"
+            ></path>
+          </svg>
+
+          CourseOrganizer
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="courses.html" class="active">My Courses</a></li>
+          <li><a href="add-course.html">Add Course</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container page-section">
+        
+        <!-- Page Header -->
+        <div class="page-header">
+            <div>
+                <h1>My Learning Dashboard</h1>
+                <p>Track your progress and manage your enrolled courses.</p>
+            </div>
+        </div>
+
+        <!-- Courses Table -->
+        <div class="table-container">
+            <div class="table-responsive">
+                <table class="course-table">
+                    <thead>
+                        <tr>
+                            <th>Course Name</th>
+                            <th>Platform</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>The Complete 2026 Web Development Bootcamp</strong>
+                                <span class="course-category">Development</span>
+                            </td>
+                            <td>Udemy</td>
+                            <td><span class="badge badge-progress">In Progress</span></td>
+                            <td><a href="#" class="action-link">Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Machine Learning A-Z: Python & R</strong>
+                                <span class="course-category">Data Science</span>
+                            </td>
+                            <td>Coursera</td>
+                            <td><span class="badge badge-pending">Not Started</span></td>
+                            <td><a href="#" class="action-link">Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Advanced CSS and Sass</strong>
+                                <span class="course-category">Design</span>
+                            </td>
+                            <td>Udemy</td>
+                            <td><span class="badge badge-completed">Completed</span></td>
+                            <td><a href="#" class="action-link">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>CS50: Introduction to Computer Science</strong>
+                                <span class="course-category">Computer Science</span>
+                            </td>
+                            <td>edX / Harvard</td>
+                            <td><span class="badge badge-progress">In Progress</span></td>
+                            <td><a href="#" class="action-link">Edit</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>UI/UX Design Principles for Beginners</strong>
+                                <span class="course-category">Design</span>
+                            </td>
+                            <td>YouTube</td>
+                            <td><span class="badge badge-completed">Completed</span></td>
+                            <td><a href="#" class="action-link">Review</a></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Mastering React JS 2026</strong>
+                                <span class="course-category">Development</span>
+                            </td>
+                            <td>Pluralsight</td>
+                            <td><span class="badge badge-progress">In Progress</span></td>
+                            <td><a href="#" class="action-link">Edit</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 CourseOrganizer. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
